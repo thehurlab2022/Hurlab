@@ -2,6 +2,28 @@
 window.PUBLICATIONS = {
  "papers": [
   {
+   "id": "xmx0ht4hjwgiv",
+   "year": "2027",
+   "authors": "G. Park¹,  B. Yoon¹,  Y. Mun¹,  K. Kim,  S.-M. Song,  H. Yoo,  M. Chung,  J. Lee,  Y. Shim,  S.B. Chun,  S. Lee,  J. Kim,  W. Kim,  J.M. Baik,  W. Choi,  H.-Y. Lee*,  T. H. Kim*,  H. Jeen*,  S. Kim*,  S. Hur*",
+   "title": "An electrically gated solid-state thermal transistor for energy-efficient thermal management",
+   "journal": "Advanced Materials",
+   "detail": "e75838",
+   "field": "cooling",
+   "home": true,
+   "doi": " https://doi.org/10.1002/adma.75838"
+  },
+  {
+   "id": "xmx0hod9nupac",
+   "year": "2027",
+   "authors": "J. Lee¹, G. Park¹, T. K. Yoon, S.-M. Song, B. Yoon, J. M. Baik, B.-K. Ju, H.-C. Song*, S.Hur*",
+   "title": "Unraveling the discrepancy between indirect and direct electrocaloric measurements",
+   "journal": "Nano Energy",
+   "detail": "",
+   "field": "metrology",
+   "home": true,
+   "doi": "10.1016/j.nanoen.2026.112613"
+  },
+  {
    "id": "xmwa6owltgwek",
    "year": "2026",
    "authors": "M.-S. Kim¹, R. Ning¹, K.Y. Huh, B.H. Kim, S.W. An, H. Choi, J.W. Choi, J.Y. Lee, B.-H. Lee, S.-M. Song, J.S. Park, S.Y. Jung, H.-J. Choi, D.-H. Han, J.-H. Han, J.D. Song, D. Park, C.-Y. Kang, S. Hur, S.O. Won, H.W. Jang, J.H. Lee, H.-Y. Lee, H.J. Chang, S.M. Yang, T.H. Kim*, S. Kim*, B.C. Lee*, S.-H. Baek*",
@@ -49,7 +71,7 @@ window.PUBLICATIONS = {
    "title": "Ultrasound-Driven Piezocatalytic Hydrogen Peroxide Generation and Application",
    "journal": "Advanced Energy Materials",
    "detail": "e71488",
-   "home": true,
+   "home": false,
    "doi": "https://doi.org/10.1002/aenm.71488",
    "field": "harvesting"
   },
@@ -121,7 +143,7 @@ window.PUBLICATIONS = {
    "note": "12 papers",
    "title": "Self-actuated thermomagnetic agitator for advanced immersion cooling in data centers",
    "year": "2026",
-   "home": false
+   "home": true
   },
   {
    "authors": "K. Soh¹, S. Koo¹, B. Yoon¹, J. E. Kim, S. Y. Chun, S. I. Hwang, J. Jung, H. W. Jang, S. Hur*, K. Kim*, J. H. Yoon*",
@@ -486,21 +508,9 @@ window.PUBLICATIONS = {
  ],
  "pipeline": [
   {
-   "id": "xmwa69x9567qf",
-   "title": "Unraveling the discrepancy between indirect and direct electrocaloric measurements",
-   "status": "accepted",
-   "home": true
-  },
-  {
    "id": "p3",
    "status": "revision",
    "title": "Electrocaloric Cooling: Measurement Guidelines and Material Design Strategies"
-  },
-  {
-   "id": "p4",
-   "status": "accepted",
-   "title": "An electrically gated solid-state thermal transistor for energy-efficient thermal management",
-   "home": true
   },
   {
    "id": "p6",
@@ -518,7 +528,7 @@ window.PUBLICATIONS = {
    "title": "Lead-free Ferroelectric thermal switch"
   }
  ],
- "updated": "2026-11-14",
+ "updated": "2026-11-28",
  "yearNotes": {
   "2021": "1 paper",
   "2022": "4 papers",
