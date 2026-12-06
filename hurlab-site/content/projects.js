@@ -41,7 +41,7 @@ window.PROJECTS = {
   },
   {
    "done": false,
-   "end": "2026-12",
+   "end": "2029-12",
    "funder": "NRF",
    "id": "j4",
    "start": "2025-07",
@@ -112,5 +112,5 @@ window.PROJECTS = {
    "track": "energy"
   }
  ],
- "updated": "2026-11-10"
+ "updated": "2026-12-06"
 };
