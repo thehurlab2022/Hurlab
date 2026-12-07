@@ -2,6 +2,15 @@
 window.PUBLICATIONS = {
  "papers": [
   {
+   "id": "xmxct2exm95ml",
+   "year": "2026",
+   "authors": "S.-M. Jang, J. You, S.-S. Lee, J. Baik, S. Hur*, C.-Y. Kang*",
+   "title": "Advances in Piezoelectric Ceramic-Polymer Composites for Vat Photopolymerization-Based Additive Manufacturing",
+   "journal": "International Journal of Extreme Manufacturing",
+   "detail": "8, 6, 062004",
+   "field": "harvesting"
+  },
+  {
    "id": "xmx0ht4hjwgiv",
    "year": "2027",
    "authors": "G. Park¹,  B. Yoon¹,  Y. Mun¹,  K. Kim,  S.-M. Song,  H. Yoo,  M. Chung,  J. Lee,  Y. Shim,  S.B. Chun,  S. Lee,  J. Kim,  W. Kim,  J.M. Baik,  W. Choi,  H.-Y. Lee*,  T. H. Kim*,  H. Jeen*,  S. Kim*,  S. Hur*",
@@ -74,15 +83,6 @@ window.PUBLICATIONS = {
    "home": false,
    "doi": "https://doi.org/10.1002/aenm.71488",
    "field": "harvesting"
-  },
-  {
-   "authors": "S.-M. Jang, J. You, S.-S. Lee, J. Baik, S. Hur*, C.-Y. Kang*",
-   "detail": "",
-   "journal": "International Journal of Extreme Manufacturing",
-   "note": "12 papers",
-   "title": "Advances in Piezoelectric Ceramic-Polymer Composites for Vat Photopolymerization-Based Additive Manufacturing",
-   "year": "2026",
-   "home": false
   },
   {
    "authors": "S.-M. Song¹, H. S. Kim¹, J. Y. Jeong¹, D.-G. Lee, G. R. Nam, J. Park, S.-B. Kim, S. B. Chun, C.-W. Lee, B. Yoon, H. Song, J. S. Han, H. Kim, J. Ryu, J. M. Baik, S. Chung, M. Kim, Y. Yan, H. M. Seung*, H.-C. Song*, S. Hur*",
