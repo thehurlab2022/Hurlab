@@ -78,7 +78,6 @@ window.PUBLICATIONS = {
   {
    "authors": "S.-M. Jang, J. You, S.-S. Lee, J. Baik, S. Hur*, C.-Y. Kang*",
    "detail": "",
-   "id": "w1",
    "journal": "International Journal of Extreme Manufacturing",
    "note": "12 papers",
    "title": "Advances in Piezoelectric Ceramic-Polymer Composites for Vat Photopolymerization-Based Additive Manufacturing",
