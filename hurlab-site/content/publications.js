@@ -527,7 +527,7 @@ window.PUBLICATIONS = {
    "title": "Lead-free Ferroelectric thermal switch"
   }
  ],
- "updated": "2026-11-28",
+ "updated": "2026-12-07",
  "yearNotes": {
   "2021": "1 paper",
   "2022": "4 papers",
