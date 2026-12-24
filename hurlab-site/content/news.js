@@ -2,8 +2,71 @@
 window.NEWS = {
  "stories": [
   {
-   "id": "xmwg5zc7qpfy7",
+   "id": "xmy1nrmbxv6bv",
    "home": true,
+   "date": "2026-12-21",
+   "kind": "Award",
+   "when": "",
+   "headline": "Our lab's research achievement has been selected as one of the Top 100 National R&D Achievements of 2026. Congratulations!",
+   "blurb": "",
+   "tag": "Energy",
+   "source": "",
+   "items": [],
+   "image": "images/news-our-lab-s-research-achievement-has-been.jpg"
+  },
+  {
+   "id": "xmy1no6zgi8hg",
+   "home": false,
+   "date": "2026-12-16",
+   "kind": "Conference",
+   "when": "",
+   "headline": "Dr. Hur joined MCARE 2026 at Bangkok, Tailand and delivered an invited presentation with a title of \"Versatile Additive Manufacturing of Piezoelectric Ceramcis\"",
+   "blurb": "",
+   "tag": "Transducers",
+   "source": "",
+   "items": []
+  },
+  {
+   "id": "xmy1nh78tublc",
+   "home": true,
+   "date": "2026-12-07",
+   "kind": "Lab",
+   "when": "",
+   "headline": "Dr. Hur visited Stockholm, Sweden, and KIST Europe during Nobel Week.",
+   "blurb": "",
+   "tag": "Energy",
+   "source": "",
+   "items": [],
+   "image": "images/news-dr-hur-visited-stockholm.jpg"
+  },
+  {
+   "id": "xmy1ne295w5wp",
+   "home": false,
+   "date": "2026-11-25",
+   "kind": "Lab",
+   "when": "",
+   "headline": "We visited a DEFOG AI Infra Experience Center to discuss current data center infrastructure and cooling technologies, as well as the future of cooling solutions.",
+   "blurb": "",
+   "tag": "Thermal",
+   "source": "",
+   "items": []
+  },
+  {
+   "id": "xmy1n2vd55vz4",
+   "home": true,
+   "date": "2026-11-16",
+   "kind": "Conference",
+   "when": "",
+   "headline": "We attended The 9th International Conference on Electronic Materials and Nanotechnology for Green Environment (ENGE).\nDr. Hur delivered an invited presentation at Session 10 'Thermal Engineering Materials and Devices'",
+   "blurb": "",
+   "tag": "Thermal",
+   "source": "",
+   "items": [],
+   "image": "images/news-we-attended-the-9th-international.jpg"
+  },
+  {
+   "id": "xmwg5zc7qpfy7",
+   "home": false,
    "date": "2026-11-13",
    "kind": "Conference",
    "when": "",
@@ -32,7 +95,7 @@ window.NEWS = {
    "date": "2026-11-06",
    "kind": "Talk",
    "when": "",
-   "headline": "Dr. presented an invited seminar at A3 symposium (KAIST) with a title of \"Probing the Coupled Electro-Thermal Characteristics in Ferroelectrics\"",
+   "headline": "Dr. Hur presented an invited seminar at A3 symposium (KAIST) with a title of \"Probing the Coupled Electro-Thermal Characteristics in Ferroelectrics\"",
    "blurb": "",
    "tag": "Thermal",
    "source": "",
@@ -54,7 +117,7 @@ window.NEWS = {
   },
   {
    "id": "xmwa7sby9i350",
-   "home": true,
+   "home": false,
    "date": "2026-09-30",
    "kind": "Conference",
    "when": "",
@@ -981,5 +1044,5 @@ window.NEWS = {
    "kind": "Lab"
   }
  ],
- "updated": "2026-11-14"
+ "updated": "2026-12-24"
 };
