@@ -1,5 +1,5 @@
 /* news — the text of the site. Edit here or in the Site editor. */
-window.NEWS = {
+window.NEWS = { 
  "stories": [
   {
    "id": "xmy1nrmbxv6bv",
