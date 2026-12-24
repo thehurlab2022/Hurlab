@@ -70,7 +70,7 @@ window.NEWS = {
    "date": "2026-11-13",
    "kind": "Conference",
    "when": "",
-   "headline": "We attended the Fall Conference of the Korean Institute of Electrical and Electronic Material Engineers held in Yeosu. Minwoo Lee, Jeyeon Lee, Byeongjin Yoon, and Saebom Chun gave oral presentations, while the rest presented posters.",
+   "headline": "We attended the Fall Conference of the Korean Institute of Electrical and Electronic Material Engineers held in Yeosu. ",
    "blurb": "",
    "tag": "Energy",
    "source": "",
