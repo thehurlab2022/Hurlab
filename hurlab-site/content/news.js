@@ -20,7 +20,7 @@ window.NEWS = {
    "date": "2026-12-16",
    "kind": "Conference",
    "when": "",
-   "headline": "Dr. Hur joined MCARE 2026 at Bangkok, Tailand and delivered an invited presentation with a title of \"Versatile Additive Manufacturing of Piezoelectric Ceramcis\"",
+   "headline": "Dr. Hur joined MCARE 2026 in Bangkok, Thailand and delivered an invited presentation with a title of \"Versatile Additive Manufacturing of Piezoelectric Ceramics\"",
    "blurb": "",
    "tag": "Transducers",
    "source": "",
